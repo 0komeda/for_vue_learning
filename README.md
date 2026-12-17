@@ -1,24 +1,18 @@
-# src
+# for_vue_learning
 
-## Project setup
-```
-yarn install
-```
+Vue 3 の学習用プロジェクト（Vite）。
 
-### Compiles and hot-reloads for development
-```
-yarn serve
-```
+## 起動
 
-### Compiles and minifies for production
-```
-yarn build
+```bash
+npm install
+npm run dev       # http://localhost:8080
 ```
 
-### Lints and fixes files
-```
-yarn lint
-```
+Docker の場合は `docker compose up --build`。
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+| コマンド | 内容 |
+| --- | --- |
+| `npm run build` | 公開用のファイルを `dist/` に作る |
+| `npm run preview` | 作ったファイルを確認する |
+| `npm run lint` | コードの問題を調べる |

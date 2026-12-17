@@ -1,7 +1,6 @@
-FROM node:18.12.0-buster
+FROM node:24-slim
 
-ENV TZ Asia/Tokyo
-
+ENV TZ=Asia/Tokyo
 WORKDIR /src
 
-RUN yarn global add @vue/cli
+CMD ["sh", "-c", "npm install && npm run dev -- --host"]
