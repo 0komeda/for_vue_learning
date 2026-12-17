@@ -16,3 +16,5 @@ Docker の場合は `docker compose up --build`。
 | `npm run build` | 公開用のファイルを `dist/` に作る |
 | `npm run preview` | 作ったファイルを確認する |
 | `npm run lint` | コードの問題を調べる |
+
+技術選定の理由と変更の経緯は [docs/tech-selection.md](docs/tech-selection.md) を参照。
